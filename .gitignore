@@ -1,0 +1,36 @@
+# Private evidence and captures
+private/
+raw-evidence/
+evidence/
+captures/
+logs/
+reports-private/
+disclosure-private/
+*.pcap
+*.pcapng
+*.cap
+*.log
+*.har
+*.img
+*.zip
+*.tar
+*.tar.*
+*.gz
+*.sha256
+*.sha256sum
+
+# Local credentials and configuration
+.env
+.env.*
+.ssh/
+*.pem
+*.key
+*.p12
+known_hosts*
+*.csv
+
+# Local editor and system files
+.idea/
+.vscode/
+.DS_Store
+*~
